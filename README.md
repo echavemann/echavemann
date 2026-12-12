@@ -1,2 +1,1 @@
-Working on the trading problem.   
-I like trees.  
+had a lot more activity before I started working :)
